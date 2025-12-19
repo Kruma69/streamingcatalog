@@ -68,7 +68,7 @@ public class Pelicula {
         this.genero = genero;
     }
 
-    public Estudio setEstudio() {
+    public Estudio getEstudio() {
         return estudio;
     }
 
